@@ -1,4 +1,4 @@
-Projeto BootCamp DIO NotebookLM - Acervo Tragédia com o Césio-137 em Goiânia
+PROJETO BOOTCAMP DIO NOTEBOOK-LM - ACERTO TRAGÉDIA COM O CÉSIO-137 EM GOIÂNIA
 
 OBJETIVO:
 Criar um acervo sobre o acidente radiológico ocorrido em Goiânia em 1987, quando pessoas foram expostas ao isótopo Césio137 que estava em uma cápsula dentro de um aparelho raio X que havia sido abandonada no local onde operava o antigo Instituto Goiano de Radioterapia (IGR), onde dois catadores desmontaram o aparelho e o venderam para um ferro-velho, resultando no maior acidente radiológico do mundo.
@@ -28,7 +28,6 @@ https://www.bbc.com/portuguese/articles/c8r4566v8jpo
 https://www.gov.br/cnen/pt-br/assunto/ultimas-noticias/cnen-tem-servidor-homenageado-pela-assembleia-legislativa-de-goias-devido-ao-trabalho-por-ocasiao-do-acidente-com-o-cesio-17-ha-37-anos
 
 ENGENHARIA DE PROMPTS (PERGUNTAS ESTRATÉGICAS ELABOORADAS, RESPOSTAS E FONTES:
-
 - Crie uma linha do tempo sobre o acidente:
 Com base nos documentos consultados, aqui está uma linha do tempo detalhando a gênese, o auge e as consequências do acidente com o Césio-137 em Goiânia:
 ### Antecedentes e Início da Tragédia
@@ -238,6 +237,7 @@ Os rejeitos foram classificados em cinco grupos no depósito definitivo de Abadi
 *   **Grupo 5:** Este grupo contém os materiais com os mais altos níveis de radiação (incluindo os restos da fonte original) e continuará oferecendo riscos por **mais de 300 anos**.
 
 Para garantir a segurança durante esse longo processo de decaimento, os rejeitos foram selados em **bunkers de concreto armado** projetados para resistir por séculos, evitando vazamentos para o meio ambiente e para o lençol freático. O local permanece sob monitoramento ambiental e vigilância permanente da Comissão Nacional de Energia Nuclear (CNEN).
+
 
 ****************************************************************************************************************************************************************************
 Miniguia de Estudos - Projeto BootCamp DIO NotebookLM - Acervo Tragédia com o Césio-137 em Goiânia
